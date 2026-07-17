@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17130f" />
+    <meta name="description" content="인터랙티브 웹 전시 SPECTRA 07. Seok's Design이 만든 일곱 개의 세계." />
+    <link rel="icon" href="/assets/nocturne.jpg" />
+    <title>Seok's Design — SPECTRA 07</title>
+  </head>
+  <body data-world="nocturne">
+    <a class="skip-link" href="#hero-title">현재 작품으로 건너뛰기</a>
+    <div id="webgl" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="fx-field" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="cursor" aria-hidden="true"><span></span></div>
+    <div class="cursor-trail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="world-impact" aria-hidden="true"><span id="impact-number">01</span><b id="impact-name">야화 도감</b></div>
+
+    <header class="topbar">
+      <a class="mark" href="#top" aria-label="Seok's Design SPECTRA 처음으로">
+        <span>Seok's Design</span><b>SPECTRA 07</b>
+      </a>
+      <p class="system-status"><span></span> 일곱 세계 공개 중</p>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="world-nav">
+        <span>세계 선택</span><i aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <nav class="world-nav" id="world-nav" aria-label="작품 세계 선택">
+      <div class="nav-track" aria-hidden="true"><span></span></div>
+      <button type="button" data-index="0" aria-label="01 야화 도감" aria-selected="true"><b>01</b><span>야화</span></button>
+      <button type="button" data-index="1" aria-label="02 색의 공방" aria-selected="false"><b>02</b><span>채색</span></button>
+      <button type="button" data-index="2" aria-label="03 잠긴 기억" aria-selected="false"><b>03</b><span>수심</span></button>
+      <button type="button" data-index="3" aria-label="04 태양 유물" aria-selected="false"><b>04</b><span>일광</span></button>
+      <button type="button" data-index="4" aria-label="05 벨벳 신호" aria-selected="false"><b>05</b><span>직물</span></button>
+      <button type="button" data-index="5" aria-label="06 빈 방의 합창" aria-selected="false"><b>06</b><span>빈방</span></button>
+      <button type="button" data-index="6" aria-label="07 기계 신경" aria-selected="false"><b>07</b><span>기계</span></button>
+    </nav>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span id="world-number">세계 01</span><i></i><span id="world-type">밤의 식물학</span></div>
+            <h1 id="hero-title"><span>야화</span><span>도감</span></h1>
+            <p class="hero-deck" id="hero-deck">사람의 불이 꺼진 뒤에야 피는 꽃들을 모았다.</p>
+            <a class="enter-link magnetic" href="#artifact"><span>작품 안으로</span><i aria-hidden="true"></i></a>
+          </div>
+
+          <figure class="hero-media" data-cursor="확대">
+            <div class="image-shell">
+              <img id="hero-image" src="/assets/nocturne.jpg" alt="어두운 정원에서 주황빛으로 핀 꽃" />
+              <div class="media-lens" aria-hidden="true">
+                <img id="lens-image" src="/assets/nocturne.jpg" alt="" />
+              </div>
+            </div>
+            <figcaption><span id="image-code">제01호 / 밤의 개화</span><b id="image-year">2026년 채집</b></figcaption>
+            <div class="media-index" aria-hidden="true">01</div>
+          </figure>
+        </div>
+
+        <div class="hero-footer">
+          <p id="coordinates">북위 35.18 / 동경 129.08</p>
+          <div class="scroll-cue"><span>아래로</span><i></i></div>
+          <p>01-07 선택</p>
+        </div>
+      </section>
+
+      <section class="statement" id="artifact" aria-labelledby="statement-title">
+        <div class="statement-number" aria-hidden="true"><span id="statement-index">01</span><i></i></div>
+        <p class="section-label" id="field-label">관찰 01 / 야간 채집</p>
+        <h2 id="statement-title">해가 지고 두 시간, 첫 개화.</h2>
+        <p class="statement-copy" id="statement-copy">달빛이 들면 꽃잎이 벌어진다. 한 장에 한 시간, 맨눈에는 멈춘 것처럼 보인다.</p>
+        <div class="orbit-word" id="orbit-word" aria-hidden="true">피다 / 오므리다 / 지다 / 피다 /</div>
+      </section>
+
+      <section class="artifact-stage" aria-labelledby="artifact-title" data-cursor="회전">
+        <div class="artifact-stage__header">
+          <p class="section-label">3D 작품 / <span id="artifact-index">01</span></p>
+          <p>키네틱 오브제 연구</p>
+        </div>
+        <div class="artifact-reticle" aria-hidden="true"><i></i><i></i><i></i><i></i><span></span></div>
+        <div class="artifact-stage__copy">
+          <h2 id="artifact-title">궤도를 그리는 유리 꽃.</h2>
+          <p id="artifact-copy">여덟 장의 투명한 꽃잎이 씨앗 주위를 돈다. 손이 가까워지면 잠깐 숨을 고른다.</p>
+        </div>
+        <dl class="artifact-stage__data">
+          <div><dt>형태</dt><dd id="artifact-form">꽃잎 궤도</dd></div>
+          <div><dt>재료</dt><dd id="artifact-material">무지갯빛 유리</dd></div>
+          <div><dt>구조</dt><dd id="artifact-mass">꽃눈 08 / 11</dd></div>
+        </dl>
+        <p class="artifact-stage__signal" aria-hidden="true"><span></span> 실시간 렌더링</p>
+      </section>
+
+      <section class="cinema" aria-labelledby="cinema-title">
+        <div class="cinema-sticky">
+          <canvas id="cinema-canvas" aria-hidden="true"></canvas>
+          <img class="cinema-image" id="cinema-image" src="/assets/nocturne.jpg" alt="" loading="lazy" />
+          <div class="cinema-shutters" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="cinema-header">
+            <p>Seok's Design / 장면 <span id="cinema-index">01</span></p>
+            <p id="cinema-mode">저속 촬영</p>
+          </div>
+          <div class="cinema-copy">
+            <p class="section-label" id="cinema-code">필름 01 / 두 번째 밤</p>
+            <h2 id="cinema-title">달빛이 줄기를 타고 내려간다.</h2>
+            <p id="cinema-copy">실제 속도는 시간당 꽃잎 한 장. 그 여덟 시간을 이십 초 필름에 감았다.</p>
+          </div>
+          <div class="cinema-timecode" aria-hidden="true"><span>00:00:00</span><i></i><span>00:07:07</span></div>
+          <div class="cinema-trace" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="specimen" aria-labelledby="specimen-title">
+        <div class="specimen-visual" data-cursor="기울이기">
+          <img id="detail-image" src="/assets/nocturne.jpg" alt="어둠 속에서 가까이 본 주황색 꽃" />
+          <div class="crop-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p id="specimen-code">표본 438번</p>
+        </div>
+        <div class="specimen-copy">
+          <p class="section-label">관찰 기록 / <span id="observation-number">01</span></p>
+          <h2 id="specimen-title">눈이 어둠에 익어야 보이는 꽃.</h2>
+          <dl>
+            <div><dt>상태</dt><dd id="state-value">개화 / 관찰 중</dd></div>
+            <div><dt>주기</dt><dd id="frequency-value">14.2룩스</dd></div>
+            <div><dt>바탕</dt><dd id="element-value">젖은 흙</dd></div>
+          </dl>
+          <p id="specimen-copy">빛이 옅어질수록 꽃은 또렷해진다. 손전등은 꺼 두는 편이 낫다.</p>
+        </div>
+      </section>
+
+      <section class="archive" aria-labelledby="archive-title">
+        <header class="archive-header">
+          <p class="section-label">Seok's Design / 장면 보관소 <span id="archive-index">01</span></p>
+          <p>한 세계 / 세 장면</p>
+        </header>
+        <h2 id="archive-title">여덟 시간의 개화, 사진 세 장.</h2>
+        <div class="archive-frames">
+          <figure><img class="archive-image" src="/assets/nocturne.jpg" alt="" loading="lazy" /><figcaption id="archive-label-a">빛이 오기 전</figcaption></figure>
+          <figure><img class="archive-image" src="/assets/nocturne.jpg" alt="" loading="lazy" /><figcaption id="archive-label-b">막 피어난 때</figcaption></figure>
+          <figure><img class="archive-image" src="/assets/nocturne.jpg" alt="" loading="lazy" /><figcaption id="archive-label-c">향만 남은 뒤</figcaption></figure>
+        </div>
+        <p class="archive-line" id="archive-line" aria-hidden="true">꽃잎 / 이슬 / 달빛 / 꽃잎 / 이슬 / 달빛 /</p>
+      </section>
+
+      <section class="handoff" aria-labelledby="handoff-title">
+        <p class="section-label">다음 세계</p>
+        <h2 id="handoff-title">다음 방에서는 규칙이 달라진다.</h2>
+        <button class="next-world magnetic" type="button">
+          <span><small>02번으로 이동</small><b id="next-title">색의 공방</b></span>
+          <i aria-hidden="true"></i>
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <span>Seok's Design / SPECTRA 07</span>
+      <span>움직이는 작품 일곱 점</span>
+      <span id="photo-credit">사진: Katelyn G / Unsplash</span>
+    </footer>
+
+    <div class="world-live" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
